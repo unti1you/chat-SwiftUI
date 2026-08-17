@@ -1,0 +1,392 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		49A7D4A5A1A6411FB33EC0DA /* SKChatSwiftApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1121800C60EF4C90BE912DDF /* SKChatSwiftApp.swift */; };
+		5B2B209370194CB7AB758643 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF8FAF99DD654C01A19249A1 /* User.swift */; };
+		C1FFF1B74304498D9C2249EE /* Group.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F27F618922C4460A6252B60 /* Group.swift */; };
+		B3E195C0F1DB47B58CD98D59 /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47548EBAE4DB4D3A91CF4B44 /* Message.swift */; };
+		61CC79C14D114607824520F2 /* APIResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2906CDAEDB94F0AB9FA242C /* APIResponse.swift */; };
+		52D92AA24E6E493FB89D66C7 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1BAC339005149D4A4B44696 /* APIService.swift */; };
+		FFA48358CD0547EBB514ABA9 /* WebSocketService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4FD02E40447475E9789B449 /* WebSocketService.swift */; };
+		952E807706CE472B821DB37B /* UserService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A041E18955FE44C9BB029AA8 /* UserService.swift */; };
+		7130D06C077C4DDA93A96B61 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61F1BBE2F0C54520865B1991 /* Constants.swift */; };
+		6A7116649AD44BF9AF2E7CDC /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7750DE06EEDA46839446395B /* Extensions.swift */; };
+		78E172DF95834495AF2BD373 /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63794D69A62B436EB83780E6 /* ImagePicker.swift */; };
+		2AAF9AED17CB4C81BA740623 /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E854BEC9052E43509BC1BFA1 /* LoginViewModel.swift */; };
+		8D975AE5134B428E842BA6A1 /* GroupListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C8BA39DE47E4B589D2EF0AB /* GroupListViewModel.swift */; };
+		17FAA39F71A24F46A23C79D7 /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 738DC8CD221B4607BDA2438B /* ChatViewModel.swift */; };
+		017A3500C0004171A7B103BD /* CreateGroupViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D5001582DA640B8A1A36877 /* CreateGroupViewModel.swift */; };
+		BD15429F06384FA8A9427A34 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87E62DB68F11453EA8B1138D /* MainTabView.swift */; };
+		EFBB100FA4FE4C76AD294E0C /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DAF24A6EA2841628BE6146A /* LoginView.swift */; };
+		CFEA0289AED941B0917ECB62 /* GroupListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41E0ACAEE01C4EC897F08BF3 /* GroupListView.swift */; };
+		37D8A2441FCF4BEAA8C72428 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DD1A9D667DB4B43B195DF00 /* ChatView.swift */; };
+		A6DEDC8A75E64CE59499736A /* CreateGroupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A43E863109B4D57B9FC7AEE /* CreateGroupView.swift */; };
+		A640B5EE990649CF95CE3560 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F500CF5686414AB0AEDEA04B /* ProfileView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		43D8914BEBFC43D7BC5962B9 /* SKChatSwift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SKChatSwift.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1121800C60EF4C90BE912DDF /* SKChatSwiftApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SKChatSwiftApp.swift; sourceTree = "<group>"; };
+		CF8FAF99DD654C01A19249A1 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		5F27F618922C4460A6252B60 /* Group.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Group.swift; sourceTree = "<group>"; };
+		47548EBAE4DB4D3A91CF4B44 /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
+		C2906CDAEDB94F0AB9FA242C /* APIResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIResponse.swift; sourceTree = "<group>"; };
+		C1BAC339005149D4A4B44696 /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		D4FD02E40447475E9789B449 /* WebSocketService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSocketService.swift; sourceTree = "<group>"; };
+		A041E18955FE44C9BB029AA8 /* UserService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserService.swift; sourceTree = "<group>"; };
+		61F1BBE2F0C54520865B1991 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		7750DE06EEDA46839446395B /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		63794D69A62B436EB83780E6 /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		E854BEC9052E43509BC1BFA1 /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
+		4C8BA39DE47E4B589D2EF0AB /* GroupListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupListViewModel.swift; sourceTree = "<group>"; };
+		738DC8CD221B4607BDA2438B /* ChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewModel.swift; sourceTree = "<group>"; };
+		5D5001582DA640B8A1A36877 /* CreateGroupViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateGroupViewModel.swift; sourceTree = "<group>"; };
+		87E62DB68F11453EA8B1138D /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		7DAF24A6EA2841628BE6146A /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		41E0ACAEE01C4EC897F08BF3 /* GroupListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupListView.swift; sourceTree = "<group>"; };
+		2DD1A9D667DB4B43B195DF00 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		5A43E863109B4D57B9FC7AEE /* CreateGroupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateGroupView.swift; sourceTree = "<group>"; };
+		F500CF5686414AB0AEDEA04B /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F8A0DEC75C4D4DCA97ECD93E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00E4AA7B753A47AAA13776E6 = {
+			isa = PBXGroup;
+			children = (
+				81EEABA9C1794685B5490DC2 /* SKChatSwift */,
+				328CDAA51DF446B5B266A7AC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		328CDAA51DF446B5B266A7AC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				43D8914BEBFC43D7BC5962B9 /* SKChatSwift.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		81EEABA9C1794685B5490DC2 /* SKChatSwift */ = {
+			isa = PBXGroup;
+			children = (
+				1121800C60EF4C90BE912DDF /* SKChatSwiftApp.swift */,
+				839A39B0F64D4B1E91E4E471 /* Models */,
+				50D74EC366DA4810928CB9C9 /* Views */,
+				39CA3558763340D298D28BA8 /* ViewModels */,
+				2B43D23C09A646DAA39337F8 /* Services */,
+				338DC2F69C114683B39DCFE8 /* Utils */,
+			);
+			path = SKChatSwift;
+			sourceTree = "<group>";
+		};
+		839A39B0F64D4B1E91E4E471 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CF8FAF99DD654C01A19249A1 /* User.swift */,
+				5F27F618922C4460A6252B60 /* Group.swift */,
+				47548EBAE4DB4D3A91CF4B44 /* Message.swift */,
+				C2906CDAEDB94F0AB9FA242C /* APIResponse.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		50D74EC366DA4810928CB9C9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				87E62DB68F11453EA8B1138D /* MainTabView.swift */,
+				F17F7F49607C46AB988EE72E /* Login */,
+				32140B3874B245E09F2136D4 /* GroupList */,
+				FA22D8A45A6647F48D3EFA83 /* Chat */,
+				40CE946B61634A89BFAF4B7F /* CreateGroup */,
+				BA8F2D9993744CC6A83F0CE9 /* Profile */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F17F7F49607C46AB988EE72E /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				7DAF24A6EA2841628BE6146A /* LoginView.swift */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
+		32140B3874B245E09F2136D4 /* GroupList */ = {
+			isa = PBXGroup;
+			children = (
+				41E0ACAEE01C4EC897F08BF3 /* GroupListView.swift */,
+			);
+			path = GroupList;
+			sourceTree = "<group>";
+		};
+		FA22D8A45A6647F48D3EFA83 /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				2DD1A9D667DB4B43B195DF00 /* ChatView.swift */,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		40CE946B61634A89BFAF4B7F /* CreateGroup */ = {
+			isa = PBXGroup;
+			children = (
+				5A43E863109B4D57B9FC7AEE /* CreateGroupView.swift */,
+			);
+			path = CreateGroup;
+			sourceTree = "<group>";
+		};
+		BA8F2D9993744CC6A83F0CE9 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				F500CF5686414AB0AEDEA04B /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		39CA3558763340D298D28BA8 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				E854BEC9052E43509BC1BFA1 /* LoginViewModel.swift */,
+				4C8BA39DE47E4B589D2EF0AB /* GroupListViewModel.swift */,
+				738DC8CD221B4607BDA2438B /* ChatViewModel.swift */,
+				5D5001582DA640B8A1A36877 /* CreateGroupViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		2B43D23C09A646DAA39337F8 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C1BAC339005149D4A4B44696 /* APIService.swift */,
+				D4FD02E40447475E9789B449 /* WebSocketService.swift */,
+				A041E18955FE44C9BB029AA8 /* UserService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		338DC2F69C114683B39DCFE8 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				61F1BBE2F0C54520865B1991 /* Constants.swift */,
+				7750DE06EEDA46839446395B /* Extensions.swift */,
+				63794D69A62B436EB83780E6 /* ImagePicker.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5872353A7E6444F7BFF43ADA /* SKChatSwift */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9F6495C8372543AC8E3125C0 /* Build configuration list for PBXNativeTarget "SKChatSwift" */;
+			buildPhases = (
+				0CF558B7BBEE421C8DC4792E /* Sources */,
+				F8A0DEC75C4D4DCA97ECD93E /* Frameworks */,
+				B860066B03C341B8AC395A98 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SKChatSwift;
+			productName = SKChatSwift;
+			productReference = 43D8914BEBFC43D7BC5962B9 /* SKChatSwift.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C8EFA21C48F54C2284F06E2C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					5872353A7E6444F7BFF43ADA = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 8E98910F4DD94ADC9EDC99E1 /* Build configuration list for PBXProject "SKChatSwift" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 00E4AA7B753A47AAA13776E6;
+			productRefGroup = 328CDAA51DF446B5B266A7AC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5872353A7E6444F7BFF43ADA /* SKChatSwift */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B860066B03C341B8AC395A98 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0CF558B7BBEE421C8DC4792E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				49A7D4A5A1A6411FB33EC0DA /* SKChatSwiftApp.swift in Sources */,
+				5B2B209370194CB7AB758643 /* User.swift in Sources */,
+				C1FFF1B74304498D9C2249EE /* Group.swift in Sources */,
+				B3E195C0F1DB47B58CD98D59 /* Message.swift in Sources */,
+				61CC79C14D114607824520F2 /* APIResponse.swift in Sources */,
+				52D92AA24E6E493FB89D66C7 /* APIService.swift in Sources */,
+				FFA48358CD0547EBB514ABA9 /* WebSocketService.swift in Sources */,
+				952E807706CE472B821DB37B /* UserService.swift in Sources */,
+				7130D06C077C4DDA93A96B61 /* Constants.swift in Sources */,
+				6A7116649AD44BF9AF2E7CDC /* Extensions.swift in Sources */,
+				78E172DF95834495AF2BD373 /* ImagePicker.swift in Sources */,
+				2AAF9AED17CB4C81BA740623 /* LoginViewModel.swift in Sources */,
+				8D975AE5134B428E842BA6A1 /* GroupListViewModel.swift in Sources */,
+				17FAA39F71A24F46A23C79D7 /* ChatViewModel.swift in Sources */,
+				017A3500C0004171A7B103BD /* CreateGroupViewModel.swift in Sources */,
+				BD15429F06384FA8A9427A34 /* MainTabView.swift in Sources */,
+				EFBB100FA4FE4C76AD294E0C /* LoginView.swift in Sources */,
+				CFEA0289AED941B0917ECB62 /* GroupListView.swift in Sources */,
+				37D8A2441FCF4BEAA8C72428 /* ChatView.swift in Sources */,
+				A6DEDC8A75E64CE59499736A /* CreateGroupView.swift in Sources */,
+				A640B5EE990649CF95CE3560 /* ProfileView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A4BF2A326D68442E9F748B8B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		36A684A2116642A589DA48C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		38558B60E32248DAB298A144 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.skchat.SKChatSwift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AC9F117831D14A16ABEA7E13 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.skchat.SKChatSwift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8E98910F4DD94ADC9EDC99E1 /* Build configuration list for PBXProject "SKChatSwift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A4BF2A326D68442E9F748B8B /* Debug */,
+				36A684A2116642A589DA48C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9F6495C8372543AC8E3125C0 /* Build configuration list for PBXNativeTarget "SKChatSwift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				38558B60E32248DAB298A144 /* Debug */,
+				AC9F117831D14A16ABEA7E13 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C8EFA21C48F54C2284F06E2C /* Project object */;
+}
